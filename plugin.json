@@ -1,0 +1,17 @@
+{
+  "name": "web-data-table-virtualization",
+  "displayName": "Virtualized High-Density Data Tables, Sorting, and Filtering (Ảo hóa Bảng Dữ liệu Mật độ Cao, Sắp xếp và Lọc Dữ liệu)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/web-data-table-virtualization",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Virtualized High-Density Data Tables, Sorting, and Filtering | Ảo hóa Bảng Dữ liệu Mật độ Cao, Sắp xếp và Lọc Dữ liệu - Xây dựng bảng dữ liệu doanh nghiệp xử lý hơn 10.000 dòng mượt mà",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply web-data-table-virtualization (Ảo hóa Bảng Dữ liệu Mật độ Cao, Sắp xếp và Lọc Dữ liệu) to my current task",
+    "Validate inputs and checklist for web-data-table-virtualization"
+  ]
+}
